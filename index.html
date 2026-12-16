@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-app">
+        <header>
+            <h1>WeatherNow</h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <form id="search-form" class="search-box">
+            <input type="text" id="city-input"
+                placeholder="Enter city name..." required>
+            <button type="submit">Search</button>
+        </form>
+
+        <div id="loading" hidden>
+            <div class="spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+
+        <div id="error" role="alert" hidden></div>
+
+        <div id="weather-card" hidden>
+            <h2 id="city-name"></h2>
+            <p id="date"></p>
+
+            <div class="main-weather">
+                <div id="weather-icon"></div>
+                <h1 id="temperature"></h1>
+                <p id="description"></p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <span>🌡️ Feels Like</span>
+                    <h3 id="feels-like"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>💧 Humidity</span>
+                    <h3 id="humidity"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨 Wind Speed</span>
+                    <h3 id="wind-speed"></h3>
+                </div>
+
+                <div class="detail">
+                    <span>👁️ Visibility</span>
+                    <h3 id="visibility"></h3>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Powered by Open-Meteo API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
